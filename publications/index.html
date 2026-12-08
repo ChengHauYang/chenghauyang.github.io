@@ -128,15 +128,17 @@
   <h1>publications</h1>
 
   <div class="pub-nav">
-    <a href="#journals">Journal Articles (14)</a> &middot;
+    <a href="#first-author">First-Author Journals (6)</a> &middot;
+    <a href="#co-authored">Co-Authored Journals (8)</a> &middot;
     <a href="#reports">Technical Reports &amp; Preprints (4)</a> &middot;
     <a href="https://scholar.google.com/citations?user=_Znf1w0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
   </div>
 
   <div class="pub-filter-bar" aria-label="Filter publications">
-    <input type="search" id="pubSearch" class="pub-search" placeholder="Filter by title, author, venue, or year..." aria-label="Filter publications">
+    <input type="search" id="pubSearch" class="pub-search" placeholder="Search publications..." aria-label="Filter publications">
     <div class="pub-filter-chips" role="group" aria-label="Topic filters">
       <button type="button" class="pub-chip active" data-topic="all">All</button>
+      <button type="button" class="pub-chip" data-topic="first-author">First Author</button>
       <button type="button" class="pub-chip" data-topic="sbm">SBM / SCZM</button>
       <button type="button" class="pub-chip" data-topic="moose">MOOSE / NEML2</button>
       <button type="button" class="pub-chip" data-topic="sciml">SciML / Benchmarks</button>
@@ -144,84 +146,22 @@
   </div>
   <p id="pubEmpty" class="pub-empty">No matching publications found.</p>
 
-  <h2 class="pub-section-title" id="journals">Journal Articles</h2>
+  <h2 class="pub-section-title" id="first-author">First-Author Journal Articles</h2>
 
   <ol class="bibliography">
-      <li>
+      <li data-first-author="true">
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/softwarex" target="_blank" rel="noopener noreferrer">
-                      SoftwareX
-                  </a>
-              </div>
-              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
-                  <div id="Choi-2026-MOOSE5" class="col p-0">
-                      <h5 class="title mb-0">
-                          5.0 &ndash; MOOSE: Enabling massively parallel multiphysics simulation
-                      </h5>
-                      <div class="author">
-                          <nobr>Namjae Choi,</nobr>
-                          <nobr>Guillaume L. Giudicelli,</nobr>
-                          <nobr>Alexander D. Lindsay,</nobr>
-                          <nobr>et al. (including <em>Cheng-Hau Yang</em>).</nobr>
-                      </div>
-                      <div>
-                          <p class="periodical font-italic">
-                              In SoftwareX, Volume 36, 103122, 2026.
-                          </p>
-                      </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.softx.2026.103122" target="_blank" rel="noopener noreferrer">DOI</a>
-                          <a class="badge grey waves-effect font-weight-light" href="/projects/#moose-neml2-gpu">Project</a>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </li>
-
-      <li>
-          <div class="row m-0 mt-3 p-0">
-              <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/softwarex" target="_blank" rel="noopener noreferrer">
-                      SoftwareX
-                  </a>
-              </div>
-              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
-                  <div id="Hu-2026-NEML2" class="col p-0">
-                      <h5 class="title mb-0">
-                          Version 3 &ndash; NEML2: An efficient and modular multiphysics constitutive modeling library for hybrid computing environments
-                      </h5>
-                      <div class="author">
-                          <nobr>Tianchen Hu,</nobr>
-                          <nobr>Mark C. Messner,</nobr>
-                          <nobr><em>Cheng-Hau Yang</em>,</nobr>
-                          <nobr>Huy Tran.</nobr>
-                      </div>
-                      <div>
-                          <p class="periodical font-italic">
-                              In SoftwareX, Volume 35, 102937, 2026.
-                          </p>
-                      </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.softx.2026.102937" target="_blank" rel="noopener noreferrer">DOI</a>
-                          <a class="badge grey waves-effect font-weight-light" href="/projects/#moose-neml2-gpu">Project</a>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </li>
-
-      <li>
-          <div class="row m-0 mt-3 p-0">
-              <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S0045782526005323" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
                       CMAME
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Yang-2026-SCZM" class="col p-0">
                       <h5 class="title mb-0">
-                          A Shifted Cohesive-Zone Method for Non-Interface-Fitted Meshes with Applications to Crystal Plasticity
+                          <a href="https://www.sciencedirect.com/science/article/pii/S0045782526005323" target="_blank" rel="noopener noreferrer">
+                              A Shifted Cohesive-Zone Method for Non-Interface-Fitted Meshes with Applications to Crystal Plasticity
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr><em>Cheng-Hau Yang</em>,</nobr>
@@ -233,26 +173,29 @@
                               In Computer Methods in Applied Mechanics and Engineering (CMAME), Volume 461, 119259, 2026.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.cma.2026.119259" target="_blank" rel="noopener noreferrer">DOI</a>
-                          <a class="badge grey waves-effect font-weight-light" href="/projects/#sczm">Project</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S0045782526005323" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.cma.2026.119259" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#sczm">Project</a>
                       </div>
                   </div>
               </div>
           </div>
       </li>
 
-      <li>
-       <div class="row m-0 mt-3 p-0">
+      <li data-first-author="true">
+          <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/journal-of-computational-physics" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S0021999125006151" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
                       JCP
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Yang-2025-SBMthermal" class="col p-0">
                       <h5 class="title mb-0">
-                          A Shifted Boundary Method for Thermal Flows
+                          <a href="https://www.sciencedirect.com/science/article/pii/S0021999125006151" target="_blank" rel="noopener noreferrer">
+                              A Shifted Boundary Method for Thermal Flows
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr><em>Cheng-Hau Yang</em>,</nobr>
@@ -265,25 +208,28 @@
                               In Journal of Computational Physics (JCP), 114333, 2025.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.jcp.2025.114333" target="_blank" rel="noopener noreferrer">DOI</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S0021999125006151" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.jcp.2025.114333" target="_blank" rel="noopener noreferrer">DOI</a>
                       </div>
                   </div>
               </div>
           </div>
       </li>
 
-      <li>
+      <li data-first-author="true">
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/journal-of-computational-physics" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S0021999125006163" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
                       JCP
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Yang-2024-OctreeSBM" class="col p-0">
                       <h5 class="title mb-0">
-                          Simulating incompressible flows over complex geometries using the shifted boundary method with incomplete adaptive octree meshes
+                          <a href="https://www.sciencedirect.com/science/article/pii/S0021999125006163" target="_blank" rel="noopener noreferrer">
+                              Simulating incompressible flows over complex geometries using the shifted boundary method with incomplete adaptive octree meshes
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr><em>Cheng-Hau Yang</em>,</nobr>
@@ -296,125 +242,101 @@
                               In Journal of Computational Physics (JCP), 114334, 2025.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.jcp.2025.114334" target="_blank" rel="noopener noreferrer">DOI</a>
-                          <a class="badge grey waves-effect font-weight-light" href="/projects/#parallel-sbm">Project</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S0021999125006163" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.jcp.2025.114334" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#parallel-sbm">Project</a>
                       </div>
                   </div>
               </div>
           </div>
       </li>
 
-      <li>
+      <li data-first-author="true">
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S0045782523008095" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
                       CMAME
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
-                  <div id="Yang-2025-INR-SBM" class="col p-0">
+                  <div id="Yang-2024-SBM-Octree" class="col p-0">
                       <h5 class="title mb-0">
-                          Direct Flow Simulations with Implicit Neural Representation of Complex Geometry
+                          <a href="https://www.sciencedirect.com/science/article/pii/S0045782523008095" target="_blank" rel="noopener noreferrer">
+                              Optimal surrogate boundary selection and scalability studies for the shifted boundary method on octree meshes
+                          </a>
                       </h5>
                       <div class="author">
-                          <nobr>Samundra Karki,</nobr>
-                          <nobr>Mehdi Shadkhah,</nobr>
                           <nobr><em>Cheng-Hau Yang</em>,</nobr>
-                          <nobr>Aditya Balu,</nobr>
+                          <nobr>Kumar Saurabh,</nobr>
+                          <nobr>Guglielmo Scovazzi,</nobr>
+                          <nobr>Claudio Canuto,</nobr>
+                          <nobr>Adarsh Krishnamurthy,</nobr>
+                          <nobr>Baskar Ganapathysubramanian.</nobr>
+                      </div>
+                      <div>
+                          <p class="periodical font-italic">
+                              In Computer Methods in Applied Mechanics and Engineering (CMAME), Volume 419, 116686, 2024.
+                          </p>
+                      </div>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S0045782523008095" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.cma.2023.116686" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#optimal-surrogate">Project</a>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </li>
+
+      <li data-first-author="true">
+          <div class="row m-0 mt-3 p-0">
+              <div class="col-sm-1 p-0 abbr">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.aimsciences.org/article/doi/10.3934/acse.2025012" target="_blank" rel="noopener noreferrer" title="Read paper on AIMS">
+                      ACSE
+                  </a>
+              </div>
+              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
+                  <div id="Yang-2025-SBM-AMR" class="col p-0">
+                      <h5 class="title mb-0">
+                          <a href="https://www.aimsciences.org/article/doi/10.3934/acse.2025012" target="_blank" rel="noopener noreferrer">
+                              Octree-based adaptive mesh refinement and the shifted boundary method for efficient fluid dynamics simulations
+                          </a>
+                      </h5>
+                      <div class="author">
+                          <nobr><em>Cheng-Hau Yang</em>,</nobr>
                           <nobr>Guglielmo Scovazzi,</nobr>
                           <nobr>Adarsh Krishnamurthy,</nobr>
                           <nobr>Baskar Ganapathysubramanian.</nobr>
                       </div>
                       <div>
                           <p class="periodical font-italic">
-                              In Computer Methods in Applied Mechanics and Engineering (CMAME), Volume 446, 118248, 2025.
+                              In Advances in Computational Science and Engineering (ACSE), 2025, Volume 4, pages 57&ndash;84.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.cma.2025.118248" target="_blank" rel="noopener noreferrer">DOI</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.aimsciences.org/article/doi/10.3934/acse.2025012" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.3934/acse.2025012" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#adaptive-sbm">Project</a>
                       </div>
                   </div>
               </div>
           </div>
       </li>
 
-      <li>
-      <div class="row m-0 mt-3 p-0">
-          <div class="col-sm-1 p-0 abbr">
-              <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.aimsciences.org/ACSE" target="_blank" rel="noopener noreferrer">
-                  ACSE
-              </a>
-          </div>
-          <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
-
-              <div id="Yang-2025-SBM-AMR" class="col p-0">
-                  <h5 class="title mb-0">Octree-based adaptive mesh refinement and the shifted boundary method for efficient fluid dynamics simulations</h5>
-                  <div class="author">
-                      <nobr><em>Cheng-Hau Yang</em>,</nobr>
-                      <nobr>Guglielmo Scovazzi,</nobr>
-                      <nobr>Adarsh Krishnamurthy,</nobr>
-                      <nobr>Baskar Ganapathysubramanian.</nobr>
-                  </div>
-
-                  <div>
-                      <p class="periodical font-italic">
-                          In Advances in Computational Science and Engineering (ACSE), 2025, Volume 4, pages 57–84.
-                      </p>
-                  </div>
-
-                  <div class="col p-0">
-                      <a class="badge grey waves-effect font-weight-light mr-1" href="https://www.aimsciences.org/article/doi/10.3934/acse.2025012" target="_blank" rel="noopener noreferrer">DOI</a>
-                      <a class="badge grey waves-effect font-weight-light" href="/projects/#adaptive-sbm">Project</a>
-                  </div>
-              </div>
-          </div>
-      </div>
-      </li>
-
-      <li>
-      <div class="row m-0 mt-3 p-0">
-          <div class="col-sm-1 p-0 abbr">
-              <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.aimsciences.org/ACSE" target="_blank" rel="noopener noreferrer">
-                  ACSE
-              </a>
-          </div>
-          <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
-
-              <div id="Shadkhah-2025-SBM-Octree" class="col p-0">
-                  <h5 class="title mb-0">Octree-Based Shifted Boundary Method: Evaluating the impact of hanging-node removal on convergence and solver performance for linear PDEs</h5>
-                  <div class="author">
-                      <nobr>Mehdi Shadkhah,</nobr>
-                      <nobr><em>Cheng-Hau Yang</em>,</nobr>
-                      <nobr>Samundra Karki,</nobr>
-                      <nobr>Baskar Ganapathysubramanian.</nobr>
-                  </div>
-
-                  <div>
-                      <p class="periodical font-italic">
-                          In Advances in Computational Science and Engineering (ACSE), 2025, Volume 4, pages 119-141.
-                      </p>
-                  </div>
-
-                  <div class="col p-0">
-                      <a class="badge grey waves-effect font-weight-light mr-1" href="https://www.aimsciences.org/article/doi/10.3934/acse.2025014" target="_blank" rel="noopener noreferrer">DOI</a>
-                  </div>
-              </div>
-          </div>
-      </div>
-      </li>
-
-      <li>
+      <li data-first-author="true">
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://data.mlr.press/" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://openreview.net/forum?id=0xrOmmB2KQ" target="_blank" rel="noopener noreferrer" title="Read paper on OpenReview">
                       DMLR
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Yang-2024-FlowBench" class="col p-0">
                       <h5 class="title mb-0">
-                          FlowBench: A Large Scale Benchmark for Flow Simulation over Complex Geometries
+                          <a href="https://openreview.net/forum?id=0xrOmmB2KQ" target="_blank" rel="noopener noreferrer">
+                              FlowBench: A Large Scale Benchmark for Flow Simulation over Complex Geometries
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr>Ronak Tali<sup>*</sup>,</nobr>
@@ -436,15 +358,57 @@
                               In <em>Journal of Data-centric Machine Learning Research (DMLR)</em>, 2025.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://openreview.net/forum?id=0xrOmmB2KQ" target="_blank" rel="noopener noreferrer">PDF</a>
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://arxiv.org/abs/2409.18032" target="_blank" rel="noopener noreferrer">arXiv</a>
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://data.mlr.press/assets/bib/v02-14.txt" target="_blank" rel="noopener noreferrer">BibTeX</a>
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://baskargroup.bitbucket.io/" target="_blank" rel="noopener noreferrer">Project Page</a>
-                          <a class="badge grey waves-effect font-weight-light" href="/projects/#flowbench">Project</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://openreview.net/forum?id=0xrOmmB2KQ" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://data.mlr.press/assets/pdf/v02-14.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                          <a class="pub-link" href="https://arxiv.org/abs/2409.18032" target="_blank" rel="noopener noreferrer">arXiv</a>
+                          <a class="pub-link" href="https://data.mlr.press/assets/bib/v02-14.txt" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                          <a class="pub-link" href="https://baskargroup.bitbucket.io/" target="_blank" rel="noopener noreferrer">Project Page</a>
+                          <a class="pub-link" href="/projects/#flowbench">Project</a>
                       </div>
                       <div class="note">
                           <small><sup>*</sup>Co-first authors</small>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </li>
+  </ol>
+
+  <h2 class="pub-section-title" id="co-authored">Co-Authored Journal Articles</h2>
+
+  <ol class="bibliography">
+      <li>
+          <div class="row m-0 mt-3 p-0">
+              <div class="col-sm-1 p-0 abbr">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S0045782525005201" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
+                      CMAME
+                  </a>
+              </div>
+              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
+                  <div id="Yang-2025-INR-SBM" class="col p-0">
+                      <h5 class="title mb-0">
+                          <a href="https://www.sciencedirect.com/science/article/pii/S0045782525005201" target="_blank" rel="noopener noreferrer">
+                              Direct Flow Simulations with Implicit Neural Representation of Complex Geometry
+                          </a>
+                      </h5>
+                      <div class="author">
+                          <nobr>Samundra Karki,</nobr>
+                          <nobr>Mehdi Shadkhah,</nobr>
+                          <nobr><em>Cheng-Hau Yang</em>,</nobr>
+                          <nobr>Aditya Balu,</nobr>
+                          <nobr>Guglielmo Scovazzi,</nobr>
+                          <nobr>Adarsh Krishnamurthy,</nobr>
+                          <nobr>Baskar Ganapathysubramanian.</nobr>
+                      </div>
+                      <div>
+                          <p class="periodical font-italic">
+                              In Computer Methods in Applied Mechanics and Engineering (CMAME), Volume 446, 118248, 2025.
+                          </p>
+                      </div>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S0045782525005201" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.cma.2025.118248" target="_blank" rel="noopener noreferrer">DOI</a>
                       </div>
                   </div>
               </div>
@@ -454,14 +418,120 @@
       <li>
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://data.mlr.press/" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S2352711026004280" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
+                      SoftwareX
+                  </a>
+              </div>
+              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
+                  <div id="Hu-2026-NEML2" class="col p-0">
+                      <h5 class="title mb-0">
+                          <a href="https://www.sciencedirect.com/science/article/pii/S2352711026004280" target="_blank" rel="noopener noreferrer">
+                              Version 3 &ndash; NEML2: An efficient and modular multiphysics constitutive modeling library for hybrid computing environments
+                          </a>
+                      </h5>
+                      <div class="author">
+                          <nobr>Tianchen Hu,</nobr>
+                          <nobr>Mark C. Messner,</nobr>
+                          <nobr><em>Cheng-Hau Yang</em>,</nobr>
+                          <nobr>Huy Tran.</nobr>
+                      </div>
+                      <div>
+                          <p class="periodical font-italic">
+                              In SoftwareX, Volume 35, 102937, 2026.
+                          </p>
+                      </div>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S2352711026004280" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.softx.2026.102937" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#moose-neml2-gpu">Project</a>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </li>
+
+      <li>
+          <div class="row m-0 mt-3 p-0">
+              <div class="col-sm-1 p-0 abbr">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S2352711026006138" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
+                      SoftwareX
+                  </a>
+              </div>
+              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
+                  <div id="Choi-2026-MOOSE5" class="col p-0">
+                      <h5 class="title mb-0">
+                          <a href="https://www.sciencedirect.com/science/article/pii/S2352711026006138" target="_blank" rel="noopener noreferrer">
+                              5.0 &ndash; MOOSE: Enabling massively parallel multiphysics simulation
+                          </a>
+                      </h5>
+                      <div class="author">
+                          <nobr>Namjae Choi,</nobr>
+                          <nobr>Guillaume L. Giudicelli,</nobr>
+                          <nobr>Alexander D. Lindsay,</nobr>
+                          <nobr>et al. (including <em>Cheng-Hau Yang</em>).</nobr>
+                      </div>
+                      <div>
+                          <p class="periodical font-italic">
+                              In SoftwareX, Volume 36, 103122, 2026.
+                          </p>
+                      </div>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S2352711026006138" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.softx.2026.103122" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#moose-neml2-gpu">Project</a>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </li>
+
+      <li>
+          <div class="row m-0 mt-3 p-0">
+              <div class="col-sm-1 p-0 abbr">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.aimsciences.org/article/doi/10.3934/acse.2025014" target="_blank" rel="noopener noreferrer" title="Read paper on AIMS">
+                      ACSE
+                  </a>
+              </div>
+              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
+                  <div id="Shadkhah-2025-SBM-Octree" class="col p-0">
+                      <h5 class="title mb-0">
+                          <a href="https://www.aimsciences.org/article/doi/10.3934/acse.2025014" target="_blank" rel="noopener noreferrer">
+                              Octree-Based Shifted Boundary Method: Evaluating the impact of hanging-node removal on convergence and solver performance for linear PDEs
+                          </a>
+                      </h5>
+                      <div class="author">
+                          <nobr>Mehdi Shadkhah,</nobr>
+                          <nobr><em>Cheng-Hau Yang</em>,</nobr>
+                          <nobr>Samundra Karki,</nobr>
+                          <nobr>Baskar Ganapathysubramanian.</nobr>
+                      </div>
+                      <div>
+                          <p class="periodical font-italic">
+                              In Advances in Computational Science and Engineering (ACSE), 2025, Volume 4, pages 119&ndash;141.
+                          </p>
+                      </div>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.aimsciences.org/article/doi/10.3934/acse.2025014" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.3934/acse.2025014" target="_blank" rel="noopener noreferrer">DOI</a>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </li>
+
+      <li>
+          <div class="row m-0 mt-3 p-0">
+              <div class="col-sm-1 p-0 abbr">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://openreview.net/forum?id=9gQnIFI4es" target="_blank" rel="noopener noreferrer" title="Read paper on OpenReview">
                       DMLR
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Shadkhah-2025-MPFBench" class="col p-0">
                       <h5 class="title mb-0">
-                          MPF-Bench: A Large Scale Dataset for SciML of Multi-Phase-Flows: Droplet and Bubble Dynamics
+                          <a href="https://openreview.net/forum?id=9gQnIFI4es" target="_blank" rel="noopener noreferrer">
+                              MPF-Bench: A Large Scale Dataset for SciML of Multi-Phase-Flows: Droplet and Bubble Dynamics
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr>Mehdi Shadkhah,</nobr>
@@ -480,9 +550,11 @@
                               In <em>Journal of Data-centric Machine Learning Research (DMLR)</em>, 2025.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://openreview.net/forum?id=9gQnIFI4es" target="_blank" rel="noopener noreferrer">PDF</a>
-                          <a class="badge grey waves-effect font-weight-light" href="https://baskargroup.github.io/mpf-bench/" target="_blank" rel="noopener noreferrer">Project Page</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://openreview.net/forum?id=9gQnIFI4es" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://data.mlr.press/assets/pdf/v02-21.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                          <a class="pub-link" href="https://data.mlr.press/assets/bib/v02-21.txt" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                          <a class="pub-link" href="https://baskargroup.github.io/mpf-bench/" target="_blank" rel="noopener noreferrer">Project Page</a>
                       </div>
                       <div class="note">
                           <small><sup>*</sup>Co-second authors</small>
@@ -493,51 +565,18 @@
       </li>
 
       <li>
-      <div class="row m-0 mt-3 p-0">
-          <div class="col-sm-1 p-0 abbr">
-              <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering" target="_blank" rel="noopener noreferrer">
-                  CMAME
-              </a>
-          </div>
-          <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
-
-              <div id="Yang-2024-SBM-Octree" class="col p-0">
-                  <h5 class="title mb-0">Optimal surrogate boundary selection and scalability studies for the shifted boundary method on octree meshes</h5>
-                  <div class="author">
-                      <nobr><em>Cheng-Hau Yang</em>,</nobr>
-                      <nobr>Kumar Saurabh,</nobr>
-                      <nobr>Guglielmo Scovazzi,</nobr>
-                      <nobr>Claudio Canuto,</nobr>
-                      <nobr>Adarsh Krishnamurthy,</nobr>
-                      <nobr>Baskar Ganapathysubramanian.</nobr>
-                  </div>
-
-                  <div>
-                      <p class="periodical font-italic">
-                          In Computer Methods in Applied Mechanics and Engineering (CMAME), Volume 419, 116686, 2024.
-                      </p>
-                  </div>
-
-                  <div class="col p-0">
-                      <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.cma.2023.116686" target="_blank" rel="noopener noreferrer">DOI</a>
-                      <a class="badge grey waves-effect font-weight-light" href="/projects/#optimal-surrogate">Project</a>
-                  </div>
-              </div>
-          </div>
-      </div>
-      </li>
-
-      <li>
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://link.springer.com/journal/366" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://link.springer.com/article/10.1007/s00366-022-01773-9" target="_blank" rel="noopener noreferrer" title="Read paper on SpringerLink">
                       EwC
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Tan-2023-AerosolCFD" class="col p-0">
                       <h5 class="title mb-0">
-                          A computational framework for transmission risk assessment of aerosolized particles in classrooms
+                          <a href="https://link.springer.com/article/10.1007/s00366-022-01773-9" target="_blank" rel="noopener noreferrer">
+                              A computational framework for transmission risk assessment of aerosolized particles in classrooms
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr>Kendrick Tan,</nobr>
@@ -551,11 +590,12 @@
                       </div>
                       <div>
                           <p class="periodical font-italic">
-                              In Engineering with Computers, Springer London, 2024, Volume 40(1), pages 235-256.
+                              In Engineering with Computers, Springer London, 2024, Volume 40(1), pages 235&ndash;256.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1007/s00366-022-01773-9" target="_blank" rel="noopener noreferrer">DOI</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://link.springer.com/article/10.1007/s00366-022-01773-9" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1007/s00366-022-01773-9" target="_blank" rel="noopener noreferrer">DOI</a>
                       </div>
                   </div>
               </div>
@@ -565,13 +605,17 @@
       <li>
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/forces-in-mechanics" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S2666359721000445" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
                       FiM
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Johnson-2022-aortic_valve_dynamics" class="col p-0">
-                      <h5 class="title mb-0">Effects of membrane and flexural stiffnesses on aortic valve dynamics: Identifying the mechanics of leaflet flutter in thinner biological tissues</h5>
+                      <h5 class="title mb-0">
+                          <a href="https://www.sciencedirect.com/science/article/pii/S2666359721000445" target="_blank" rel="noopener noreferrer">
+                              Effects of membrane and flexural stiffnesses on aortic valve dynamics: Identifying the mechanics of leaflet flutter in thinner biological tissues
+                          </a>
+                      </h5>
                       <div class="author">
                           <nobr>Emily L. Johnson,</nobr>
                           <nobr>Manoj R. Rajanna,</nobr>
@@ -583,8 +627,9 @@
                               In Forces in Mechanics, Volume 6, 100053, 2022.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.finmec.2021.100053" target="_blank" rel="noopener noreferrer">DOI</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S2666359721000445" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.finmec.2021.100053" target="_blank" rel="noopener noreferrer">DOI</a>
                       </div>
                   </div>
               </div>
@@ -594,13 +639,17 @@
       <li>
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/journal/mechanics-research-communications" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.sciencedirect.com/science/article/pii/S0093641320301324" target="_blank" rel="noopener noreferrer" title="Read paper on ScienceDirect">
                       MRC
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Xu-2021-left_ventricular_hemodynamics" class="col p-0">
-                      <h5 class="title mb-0">Computational investigation of left ventricular hemodynamics following bioprosthetic aortic and mitral valve replacement</h5>
+                      <h5 class="title mb-0">
+                          <a href="https://www.sciencedirect.com/science/article/pii/S0093641320301324" target="_blank" rel="noopener noreferrer">
+                              Computational investigation of left ventricular hemodynamics following bioprosthetic aortic and mitral valve replacement
+                          </a>
+                      </h5>
                       <div class="author">
                           <nobr>Fei Xu,</nobr>
                           <nobr>Emily L. Johnson,</nobr>
@@ -616,9 +665,10 @@
                               In Mechanics Research Communications, Volume 112, 103604, 2021.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.1016/j.mechrescom.2020.103604" target="_blank" rel="noopener noreferrer">DOI</a>
-                          <a class="badge grey waves-effect font-weight-light" href="/projects/#left-ventricle">Project</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.sciencedirect.com/science/article/pii/S0093641320301324" target="_blank" rel="noopener noreferrer">Paper &#8599;</a>
+                          <a class="pub-link" href="https://doi.org/10.1016/j.mechrescom.2020.103604" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#left-ventricle">Project</a>
                       </div>
                   </div>
               </div>
@@ -629,17 +679,19 @@
   <h2 class="pub-section-title" id="reports">Technical Reports &amp; Preprints</h2>
 
   <ol class="bibliography">
-      <li>
+      <li data-first-author="true">
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.osti.gov/" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.osti.gov/biblio/3422582" target="_blank" rel="noopener noreferrer" title="Read report on OSTI">
                       OSTI
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Yang-2026-SCZM-Report" class="col p-0">
                       <h5 class="title mb-0">
-                          Non-conformal interface-cohesive modeling with the shifted boundary method
+                          <a href="https://www.osti.gov/biblio/3422582" target="_blank" rel="noopener noreferrer">
+                              Non-conformal interface-cohesive modeling with the shifted boundary method
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr><em>Cheng-Hau Yang</em>,</nobr>
@@ -651,10 +703,46 @@
                               Argonne National Laboratory Technical Report, ANL-26/22, U.S. Department of Energy, 2026.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://www.osti.gov/servlets/purl/3422582" target="_blank" rel="noopener noreferrer">PDF</a>
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://doi.org/10.2172/3422582" target="_blank" rel="noopener noreferrer">DOI</a>
-                          <a class="badge grey waves-effect font-weight-light" href="/projects/#sczm">Project</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.osti.gov/biblio/3422582" target="_blank" rel="noopener noreferrer">Report &#8599;</a>
+                          <a class="pub-link" href="https://www.osti.gov/servlets/purl/3422582" target="_blank" rel="noopener noreferrer">PDF</a>
+                          <a class="pub-link" href="https://doi.org/10.2172/3422582" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#sczm">Project</a>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </li>
+
+      <li data-first-author="true">
+          <div class="row m-0 mt-3 p-0">
+              <div class="col-sm-1 p-0 abbr">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.osti.gov/biblio/2583685" target="_blank" rel="noopener noreferrer" title="Read report on OSTI">
+                      OSTI
+                  </a>
+              </div>
+              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
+                  <div id="Yang-2025-WRS-BlackBear" class="col p-0">
+                      <h5 class="title mb-0">
+                          <a href="https://www.osti.gov/biblio/2583685" target="_blank" rel="noopener noreferrer">
+                              Improved Weld Residual Stress Modeling System in BlackBear
+                          </a>
+                      </h5>
+                      <div class="author">
+                          <nobr><em>Cheng-Hau Yang</em>,</nobr>
+                          <nobr>Mark C. Messner,</nobr>
+                          <nobr>Tianchen Hu.</nobr>
+                      </div>
+                      <div>
+                          <p class="periodical font-italic">
+                              Argonne National Laboratory Technical Report, ANL-25/23, U.S. Department of Energy, 2025.
+                          </p>
+                      </div>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.osti.gov/biblio/2583685" target="_blank" rel="noopener noreferrer">Report &#8599;</a>
+                          <a class="pub-link" href="https://www.osti.gov/servlets/purl/2583685" target="_blank" rel="noopener noreferrer">PDF</a>
+                          <a class="pub-link" href="https://doi.org/10.2172/2583685" target="_blank" rel="noopener noreferrer">DOI</a>
+                          <a class="pub-link" href="/projects/#welding">Project</a>
                       </div>
                   </div>
               </div>
@@ -664,14 +752,16 @@
       <li>
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.osti.gov/" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.osti.gov/biblio/3391368" target="_blank" rel="noopener noreferrer" title="Read report on OSTI">
                       OSTI
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Munday-2026-XFEM-WRS" class="col p-0">
                       <h5 class="title mb-0">
-                          Integrated Simulation of Weld Residual Stress Evolution and Crack Propagation Using XFEM
+                          <a href="https://www.osti.gov/biblio/3391368" target="_blank" rel="noopener noreferrer">
+                              Integrated Simulation of Weld Residual Stress Evolution and Crack Propagation Using XFEM
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr>Lynn B. Munday,</nobr>
@@ -685,9 +775,10 @@
                               Idaho National Laboratory Technical Report, INL/RPT-26-93507, U.S. Department of Energy, 2026.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://www.osti.gov/biblio/3391368" target="_blank" rel="noopener noreferrer">OSTI</a>
-                          <a class="badge grey waves-effect font-weight-light" href="https://doi.org/10.2172/3391368" target="_blank" rel="noopener noreferrer">DOI</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://www.osti.gov/biblio/3391368" target="_blank" rel="noopener noreferrer">Report &#8599;</a>
+                          <a class="pub-link" href="https://www.osti.gov/servlets/purl/3391368" target="_blank" rel="noopener noreferrer">PDF</a>
+                          <a class="pub-link" href="https://doi.org/10.2172/3391368" target="_blank" rel="noopener noreferrer">DOI</a>
                       </div>
                   </div>
               </div>
@@ -697,45 +788,16 @@
       <li>
           <div class="row m-0 mt-3 p-0">
               <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://www.osti.gov/" target="_blank" rel="noopener noreferrer">
-                      OSTI
-                  </a>
-              </div>
-              <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
-                  <div id="Yang-2025-WRS-BlackBear" class="col p-0">
-                      <h5 class="title mb-0">
-                          Improved Weld Residual Stress Modeling System in BlackBear
-                      </h5>
-                      <div class="author">
-                          <nobr><em>Cheng-Hau Yang</em>,</nobr>
-                          <nobr>Mark C. Messner,</nobr>
-                          <nobr>Tianchen Hu.</nobr>
-                      </div>
-                      <div>
-                          <p class="periodical font-italic">
-                              Argonne National Laboratory Technical Report, ANL-25/23, U.S. Department of Energy, 2025.
-                          </p>
-                      </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://www.osti.gov/biblio/2583685" target="_blank" rel="noopener noreferrer">OSTI</a>
-                          <a class="badge grey waves-effect font-weight-light" href="/projects/#welding">Project</a>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </li>
-
-      <li>
-          <div class="row m-0 mt-3 p-0">
-              <div class="col-sm-1 p-0 abbr">
-                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://arxiv.org/abs/2305.19398" target="_blank" rel="noopener noreferrer">
+                  <a class="badge font-weight-bold danger-color-dark align-middle" style="width: 53px;" href="https://arxiv.org/abs/2305.19398" target="_blank" rel="noopener noreferrer" title="Read preprint on arXiv">
                       arXiv
                   </a>
               </div>
               <div class="col-sm-11 mt-2 mt-sm-0 p-0 pl-xs-0 pl-sm-4 pr-xs-0 pr-sm-2">
                   <div id="Heisler-2023-FinE" class="col p-0">
                       <h5 class="title mb-0">
-                          Generating Finite Element Codes combining Adaptive Octrees with Complex Geometries
+                          <a href="https://arxiv.org/abs/2305.19398" target="_blank" rel="noopener noreferrer">
+                              Generating Finite Element Codes combining Adaptive Octrees with Complex Geometries
+                          </a>
                       </h5>
                       <div class="author">
                           <nobr>Eric Heisler,</nobr>
@@ -749,8 +811,9 @@
                               arXiv preprint arXiv:2305.19398, 2023.
                           </p>
                       </div>
-                      <div class="col p-0">
-                          <a class="badge grey waves-effect font-weight-light mr-1" href="https://arxiv.org/abs/2305.19398" target="_blank" rel="noopener noreferrer">arXiv</a>
+                      <div class="pub-links">
+                          <a class="pub-link pub-link-primary" href="https://arxiv.org/abs/2305.19398" target="_blank" rel="noopener noreferrer">Preprint &#8599;</a>
+                          <a class="pub-link" href="https://arxiv.org/pdf/2305.19398" target="_blank" rel="noopener noreferrer">PDF</a>
                       </div>
                   </div>
               </div>
@@ -784,7 +847,7 @@
 
       var topicKeywords = {
         sbm: ['shifted', 'sczm', 'cohesive', 'surrogate', 'octree', 'finite cell', 'non-conformal', 'immersed'],
-        moose: ['moose', 'neml2', 'welding', 'blackbear', 'libmesh'],
+        moose: ['moose', 'neml2', 'weld', 'blackbear', 'libmesh'],
         sciml: ['flowbench', 'mpfbench', 'mpf-bench', 'machine learning', 'neural', 'dmlr', 'benchmark']
       };
       var activeTopic = 'all';
@@ -799,9 +862,13 @@
           items.forEach(function (li) {
             var text = li.textContent.toLowerCase();
             var matchesQuery = !query || text.indexOf(query) !== -1;
-            var matchesTopic = activeTopic === 'all' || (topicKeywords[activeTopic] || []).some(function (kw) {
-              return text.indexOf(kw) !== -1;
-            });
+            var matchesTopic =
+              activeTopic === 'all' ||
+              (activeTopic === 'first-author'
+                ? li.getAttribute('data-first-author') === 'true'
+                : (topicKeywords[activeTopic] || []).some(function (kw) {
+                    return text.indexOf(kw) !== -1;
+                  }));
             var show = matchesQuery && matchesTopic;
             li.style.display = show ? '' : 'none';
             if (show) {

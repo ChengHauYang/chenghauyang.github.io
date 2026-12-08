@@ -1065,12 +1065,126 @@ html {
   }
 }
 
-/* Bibliography author highlight & dark mode link polish */
+/* Bibliography author highlight, title links & action pills */
+.pub-section-title[id],
+.bibliography [id] {
+  scroll-margin-top: 6rem;
+}
+
+.bibliography > li {
+  padding-bottom: 0.45rem;
+}
+
+.bibliography li .title a {
+  color: var(--text-strong);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.bibliography li .title a:hover,
+.bibliography li .title a:focus-visible {
+  color: var(--accent-blue);
+  text-decoration: underline;
+}
+
+[data-theme="dark"] .bibliography li .title a {
+  color: var(--text-strong);
+}
+
+[data-theme="dark"] .bibliography li .title a:hover,
+[data-theme="dark"] .bibliography li .title a:focus-visible {
+  color: var(--accent-blue);
+}
+
+[data-theme="dark"] .bibliography .abbr a {
+  color: #ffffff !important;
+}
+
 .bibliography li .author nobr > em {
   color: var(--accent-blue);
 }
 [data-theme="dark"] .bibliography li .author a {
   color: var(--text);
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.45rem;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.pub-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.16rem 0.55rem;
+  font-size: 0.74rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text);
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.pub-link:hover,
+.pub-link:focus-visible {
+  color: var(--accent-blue);
+  border-color: var(--accent-blue);
+  background: rgba(10, 59, 217, 0.06);
+  text-decoration: none;
+}
+
+.pub-link-primary {
+  color: var(--accent-blue);
+  background: rgba(10, 59, 217, 0.08);
+  border-color: rgba(10, 59, 217, 0.3);
+  font-weight: 600;
+}
+
+.pub-link-primary:hover,
+.pub-link-primary:focus-visible {
+  color: #ffffff;
+  background: var(--accent-blue);
+  border-color: var(--accent-blue);
+  text-decoration: none;
+}
+
+[data-theme="dark"] .content .pub-link {
+  color: var(--text);
+}
+
+[data-theme="dark"] .content .pub-link:hover,
+[data-theme="dark"] .content .pub-link:focus-visible {
+  color: var(--accent-blue);
+  background: rgba(106, 163, 255, 0.12);
+}
+
+[data-theme="dark"] .content .pub-link-primary {
+  color: var(--accent-blue);
+  background: rgba(106, 163, 255, 0.14);
+  border-color: rgba(106, 163, 255, 0.36);
+}
+
+[data-theme="dark"] .content .pub-link-primary:hover,
+[data-theme="dark"] .content .pub-link-primary:focus-visible {
+  color: #0f1419;
+  background: var(--accent-blue);
+  border-color: var(--accent-blue);
+}
+
+.bibliography li .note {
+  padding: 0;
+  border-left: none;
+  border-radius: 0;
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 /* Responsive project videos & embeds */
